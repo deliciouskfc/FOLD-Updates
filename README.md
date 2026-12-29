@@ -1,6 +1,6 @@
 # 折光 FOLD 安卓版
 
-[下载最新版 APK](https://github.com/deliciouskfc/FOLD-Updates/releases/download/v1.9.7/FOLD_1.9.7_Android.apk)　·　[查看版本说明](https://github.com/deliciouskfc/FOLD-Updates/releases/latest)
+[下载最新版 APK](https://github.com/deliciouskfc/FOLD-Updates/releases/download/v1.9.8/FOLD_1.9.8_Android.apk)　·　[查看版本说明](https://github.com/deliciouskfc/FOLD-Updates/releases/latest)
 
 ## 第一次安装或从 1.9.6 及更早版本升级
 
